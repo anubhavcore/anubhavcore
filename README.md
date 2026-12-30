@@ -9,17 +9,17 @@ I make 3D scenes and films by working with AI, and I publish how they're made: t
 
 ## Featured project
 
-### [Floating desk in a meadow](https://github.com/anubhavcore/floating-desk-blender)
+### [Pilox](https://github.com/anubhavcore/pilox)
 
-<a href="https://github.com/anubhavcore/floating-desk-blender"><img src="https://raw.githubusercontent.com/anubhavcore/floating-desk-blender/main/media/stages.jpg" width="100%" alt="The same shot in four stages: wireframe, clay, plain colours and final render"></a>
+<a href="https://github.com/anubhavcore/pilox"><img src="https://raw.githubusercontent.com/anubhavcore/pilox/main/docs/images/desktop.jpg" width="100%" alt="A Windows desktop with Pilox: the island with the cat Mochi at the top, and widgets of clear glass on the left"></a>
 
-A 5-second film built in Blender by talking to Claude.
+Your AI works. You do something else. Pilox tells you when it needs you.
 
-- Every object and all 936,000 blades of grass are made by code
-- One command for each step, from grey preview to finished video with sound
-- Open source under MIT, so you can take it apart and make your own
+- See what Claude Code and Codex are doing, and allow or deny their requests from any app
+- Real Liquid Glass at the top of your Windows 11 screen, with music, widgets and a phone remote
+- Written in Rust, free and open source under GPL-3.0
 
-[**Watch it**](https://github.com/anubhavcore/floating-desk-blender/blob/main/media/comparison.mp4) &nbsp;·&nbsp; [**How it was made**](https://github.com/anubhavcore/floating-desk-blender/blob/main/docs/HOW_IT_WAS_MADE.md) &nbsp;·&nbsp; [**The real prompts**](https://github.com/anubhavcore/floating-desk-blender/blob/main/docs/PROMPTS.md)
+[**Download**](https://github.com/anubhavcore/pilox/releases/latest) &nbsp;·&nbsp; [**What it does**](https://github.com/anubhavcore/pilox#your-ai-asks-you-answer) &nbsp;·&nbsp; [**Source code**](https://github.com/anubhavcore/pilox)
 
 ## What I work with
 
@@ -27,4 +27,4 @@ A 5-second film built in Blender by talking to Claude.
 
 ## Say hi
 
-Questions about a project? [Open an issue](https://github.com/anubhavcore/floating-desk-blender/issues), or find me on X at [@anubhavcore](https://x.com/anubhavcore).
+Questions about a project? [Open an issue](https://github.com/anubhavcore/pilox/issues), or find me on X at [@anubhavcore](https://x.com/anubhavcore).
